@@ -33,8 +33,7 @@ export const doctor: DoctorProfile = {
   city: "Tuxtla Gutiérrez",
   state: "Chiapas",
   country: "México",
-  googleMapsUrl:
-    "https://www.google.com/maps/search/?api=1&query=Alpha+Medical+Center+Paseo+de+las+Fuentes+452+Colonia+Santa+Elena+Tuxtla+Guti%C3%A9rrez+Chiapas",
+  googleMapsUrl: "https://g.page/r/CR-F0_DLpBaiEBM/",
   // Consulta general base — las demás tarifas (PAP, colposcopia, paquetes,
   // procedimientos específicos) viven en cada entidad de servicios.ts y en
   // la sección "Precios y Promociones" de home, no solo aquí.
@@ -72,5 +71,5 @@ export const doctor: DoctorProfile = {
     { degree: "Diplomado en Colposcopia y Patología del Tracto Genital Inferior", institution: "Colegio Mexicano de Ginecólogos dedicados a la Colposcopia" },
     { degree: "Diplomado en Colposcopia Avanzada", institution: "Colegio Mexicano de Ginecólogos dedicados a la Colposcopia" },
   ],
-  sameAs: [],
+  sameAs: ["https://g.page/r/CR-F0_DLpBaiEBM/"],
 };

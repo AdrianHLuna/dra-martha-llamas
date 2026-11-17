@@ -16,7 +16,12 @@ export default function ContactoPage() {
     <main>
       <Breadcrumbs items={[{ label: "Inicio", href: "/" }, { label: "Contacto" }]} isDark={false} />
 
-      <MapFacade address={doctor.address} whatsapp={doctor.whatsapp} />
+      <MapFacade
+        address={doctor.address}
+        whatsapp={doctor.whatsapp}
+        googleMapsUrl={doctor.googleMapsUrl}
+        businessName={`Ginecóloga ${doctor.title} ${doctor.name}`}
+      />
 
       {/* Ficha vertical tipo línea de tiempo en vez de 3 columnas planas, y
           el bloque de reserva integrado al costado en el mismo grid, no
@@ -30,6 +35,14 @@ export default function ContactoPage() {
             </span>
             <h2 className="font-semibold text-[color:var(--color-ink)]">Dirección</h2>
             <p className="mt-1 text-sm text-[color:var(--color-ink-soft)]">{doctor.address}</p>
+            <a
+              href={doctor.googleMapsUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="mt-2 inline-flex items-center gap-1.5 text-xs font-semibold text-primary hover:underline"
+            >
+              Abrir perfil oficial en Google Maps →
+            </a>
           </div>
 
           <div className="relative">
