@@ -36,6 +36,37 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       lang="es-MX"
       className={`${quicksand.variable} ${workSans.variable} ${parisienne.variable}`}
     >
+      <head>
+        {/* Etiqueta Google Ads */}
+        <script async src="https://www.googletagmanager.com/gtm.js?id=AW-18581075814" />
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());`,
+          }}
+        />
+
+        {/* Etiqueta de Google Analytics */}
+        <script async src="https://www.googletagmanager.com/gtm.js?id=G-H3DZJHH50V" />
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());`,
+          }}
+        />
+
+        {/* Etiqueta de Google Tag Manager */}
+        <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KKMWJMDD" />
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());`,
+          }}
+        />
+      </head>
       <body className="overflow-x-hidden w-full pb-16 md:pb-0">
         <GoogleAnalytics />
         <Header />
