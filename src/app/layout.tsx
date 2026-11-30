@@ -10,7 +10,7 @@ import FloatingButtons from "@/components/FloatingButtons";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000"),
+  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "https://www.dramarthallamas.com"),
   title: {
     default: `${doctor.title} ${doctor.name} — ${doctor.specialistTitle} en ${doctor.city}`,
     template: `%s | ${doctor.title} ${doctor.name}`,
